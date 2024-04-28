@@ -1,3 +1,5 @@
+Because of the size of the project, I'm just going to store data in csv's because I doubt there'd be more than 50 rows per csv.
+
 Right now I can think of three potential solutions to where to store data:
 1. Just put it in git. I think that this is simplest and laziest way to go about things. I think that this means that every developer and the server are able to have access to the same data at the expense of privacy. It's also awkward to have the repository contain some pretty nasty data uploaded by a user. The bigger problem is that the data would be a huge pain in the butt to upload and sync up. 
 2. Have the server just contain the it's own data files and developer contain their own data files. This is problematic because it would be annoying for a developer to get the data from the server and that every computer is working with different data. This does allow us to separate "main data" (idk if there is a smarter word for this) and "test data" pretty naturally as "main data" would exist on the server and "test data" existing on developer data. This methodology could also be problematic depending on how build procedures and/or test cases are written.
