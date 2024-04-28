@@ -1,1 +1,6 @@
-sf
+Right now I can think of three potential solutions to where to store data:
+1. Just put it in git. I think that this is simplest and laziest way to go about things. I think that this means that every developer and the server are able to have access to the same data at the expense of privacy. It's also awkward to have the repository contain some pretty nasty data uploaded by a user. The bigger problem is that the data would be a huge pain in the butt to upload and sync up. 
+2. Have the server just contain the it's own data files and developer contain their own data files. This is problematic because it would be annoying for a developer to get the data from the server and that every computer is working with different data. This does allow us to separate "main data" (idk if there is a smarter word for this) and "test data" pretty naturally as "main data" would exist on the server and "test data" existing on developer data. This methodology could also be problematic depending on how build procedures and/or test cases are written.
+3. Use Google Cloud Services or AWS's free tier to host the data on the cloud. This potentially solves all the problems, but honestly probably be the most complicated part of the project as things currently are.
+
+I think for now I will start with the 2nd approach and if the projects takes on a form where GPS/AWS fits then I will switch to those. Hopefully that switch isn't too bad, I'll have to make sure that data transfer is smartly decoupled.
